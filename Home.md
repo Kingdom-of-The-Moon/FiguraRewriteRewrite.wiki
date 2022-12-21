@@ -1,4 +1,1 @@
----
-layout: forward
-target: https://example.com
----
+wiki still wip; sorry
