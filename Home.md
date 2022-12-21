@@ -1,1 +1,4 @@
-WIKI is still WIP, sorry!
+---
+layout: forward
+target: https://example.com
+---
